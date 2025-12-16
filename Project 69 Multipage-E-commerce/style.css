@@ -1,0 +1,414 @@
+/* Google fonts  */
+@import url("https://fonts.googleapis.com/css2?family=Kaushan+Script&family=League+Spartan:wght@100..900&family=Mea+Culpa&family=Outfit:wght@100..900&family=Play:wght@400;700&family=Playfair+Display+SC:wght@400;700;900&family=Playfair:ital,opsz@0,5..1200;1,5..1200&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,400&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Play:wght@400;700&family=Playfair+Display+SC:wght@400;700;900&family=Playfair:ital,opsz@0,5..1200;1,5..1200&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,400;1,500&display=swap");
+/* font-family: "Poppins", sans-serif; */
+/* font-family: "Kaushan Script", cursive; */
+/* reset style */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* CSS Variable */
+:root {
+  --popFont: "Poppins", sans-serif;
+  --sansFont: "sans-serif";
+  --lightColor: #fff;
+  --darkColor: #000;
+  --goldColor: #ffa500;
+  --color: #181229;
+  --kaushanFont: "Kaushan Script", cursive;
+  --hTextColor: #302945;
+  --logoColor: #8ac039;
+}
+
+/* Body CSS  */
+body {
+  background-color: #fff;
+}
+
+/* =========== Navbar Section Start Here ============ */
+.main-navbar-container {
+  background-color: #f1f1f1;
+}
+.main-navbar-container .navbar-brand {
+  span {
+    font-family: var(--popFont);
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--hTextColor);
+    margin-left: 12px;
+    transition: all 0.6s;
+  }
+  i {
+    color: var(--goldColor);
+    transition: all 0.6s;
+  }
+}
+.main-navbar-container .navbar-brand:hover {
+  span {
+    color: #f7bd50;
+  }
+  i {
+    color: #f7bd50;
+  }
+}
+
+.main-navbar-container .navbar-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 8px 0;
+}
+.main-navbar-container .navbar-wrapper ul li {
+  display: inline-block;
+  font-family: var(--popFont);
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 0 15px;
+  a {
+    transition: all 0.5s;
+  }
+}
+.main-navbar-container .navbar-wrapper ul li a:hover {
+  color: #f7bd50;
+}
+.main-navbar-container .form-item {
+  position: relative;
+  button {
+    padding: 5px 13px;
+    margin: 0 6px;
+    border: none;
+    outline: none;
+    background-color: var(--goldColor);
+    border-radius: 6px;
+    transition: all 0.5s;
+    i {
+      font-size: 1.2rem;
+      color: var(--lightColor);
+    }
+  }
+  .shop-btn {
+    position: relative;
+  }
+  .badgs {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    text-align: center;
+    background-color: #181229;
+    color: var(--lightColor);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+.main-navbar-container .form-item button:hover {
+  background-color: #f7bd50;
+}
+
+.main-navbar-container .form-item .search {
+  display: none;
+  position: absolute;
+  top: 3.5rem;
+  right: 2rem;
+  z-index: 1000;
+  input {
+    border: 2px solid #8ac039;
+    border-radius: 4px;
+    box-shadow: 2px 2px 8px #c0bfbf;
+    outline: none;
+    width: 200px;
+    padding: 5px 10px;
+  }
+}
+/* =========== Navbar Section End Here ============ */
+
+/* =========== Heading Section Start Here ========= */
+.main-heading-wrapper {
+  background-image: url(./images/b__5_-removebg-preview.png);
+  width: 100%;
+  height: 80vh;
+  background-position: calc(85%);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-color: rgb(253, 248, 248);
+
+  position: relative;
+}
+
+.main-heading-wrapper .text-wrapper {
+  position: absolute;
+  width: 450px;
+  top: 24%;
+  left: 10%;
+  h6 {
+    font-family: var(--popFont);
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: tomato;
+  }
+  h1 {
+    margin-top: 1rem;
+    font-family: var(--popFont);
+    font-weight: bold;
+    font-size: 3rem;
+    color: var(--color);
+    span {
+      color: tomato;
+    }
+  }
+  p {
+    margin-top: 1rem;
+    font-family: sans-serif;
+    color: #727175;
+    line-height: 22px;
+    letter-spacing: 0.6px;
+    font-size: 15px;
+  }
+  button {
+    margin-top: 1rem;
+    padding: 10px 24px;
+    border: none;
+    outline: none;
+    font-family: var(--popFont);
+    background-color: tomato;
+    color: var(--lightColor);
+    border-radius: 1.5rem;
+  }
+}
+/* =========== Heading Section End Here ========= */
+
+/* ========== About Section Start Here ========= */
+
+.about-section-wrapper {
+  margin-top: 3rem;
+}
+
+.about-section-wrapper .main-wrapper {
+  display: flex;
+  gap: 3rem;
+}
+.about-section-wrapper .main-wrapper .left-wrapper {
+  img {
+    width: 650px;
+    border-radius: 3px;
+  }
+}
+
+.about-section-wrapper .main-wrapper .right-wrapper {
+  margin-top: 1rem;
+  h4 {
+    font-family: var(--popFont);
+    font-size: 1.7rem;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  p {
+    margin-top: 10px;
+    font-family: sans-serif;
+    color: rgb(109, 108, 108);
+    font-size: 15px;
+  }
+  button {
+    margin-top: 10px;
+    padding: 10px 22px;
+    background-color: tomato;
+    border: none;
+    outline: none;
+    border-radius: 1.7rem;
+    font-family: var(--popFont);
+    color: var(--lightColor);
+  }
+}
+/* ========== About Section End Here ========= */
+
+/* ========== Our Product Section Start Here =========  */
+.main-product-wrapper {
+  margin-top: 2rem;
+}
+
+.main-product-wrapper .product-heading {
+  text-align: center;
+  h3 {
+    font-family: var(--popFont);
+    font-size: 2.6rem;
+    font-weight: 600;
+    color: var(--hTextColor);
+  }
+}
+.main-product-wrapper .card-wrapper {
+  margin-top: 2rem;
+  border: 1px solid #ddd;
+  box-shadow: 2px 2px 8px #c1c1c1;
+  padding: 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.5s;
+  img {
+    width: 100%;
+    height: 280px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+  }
+  .text {
+    margin-top: 1rem;
+    position: relative;
+    h4 {
+      font-family: var(--popFont);
+      font-size: 1.3rem;
+    }
+    h3 {
+      margin-top: 1rem;
+      font-family: var(--popFont);
+      font-size: 1.2rem;
+      color: tomato;
+      del {
+        color: gray;
+        font-size: 1rem;
+      }
+    }
+  }
+  .card-badgs {
+    width: 50px;
+    height: 40px;
+    border-radius: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--logoColor);
+    position: absolute;
+    right: -20px;
+    bottom: -29px;
+    transition: all 0.5s;
+    i {
+      color: var(--lightColor);
+      font-size: 1.3rem;
+    }
+  }
+}
+.main-product-wrapper .card-wrapper:hover {
+  transform: scale(1.01);
+}
+.main-product-wrapper .card-wrapper .card-badgs:hover {
+  background-color: var(--goldColor);
+}
+
+.main-product-wrapper .card-wrapper img:hover {
+  -webkit-transform: scaleX(-1);
+  transform: scaleX(-1);
+  transition: all 1s;
+}
+/* ========== Our Product Section End Here =========  */
+
+/* ========= Review Section Start Here ========= */
+.main-review-wrapper {
+  margin-top: 2rem;
+}
+.main-review-wrapper .review-heading {
+  text-align: center;
+  h3 {
+    font-size: 2.6rem;
+    font-weight: 600;
+    color: var(--hTextColor);
+  }
+}
+
+.main-review-wrapper .card {
+  margin-top: 2rem;
+  cursor: pointer;
+  box-shadow: 2px 2px 8px #dddddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  transition: all 0.4s;
+  img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+  }
+  .card-text {
+    text-align: center;
+    margin-top: 10px;
+    h4 {
+      font-family: var(--popFont);
+      font-size: 1.4rem;
+    }
+    p {
+      font-family: sans-serif;
+      font-size: 15px;
+      color: grey;
+      margin: 0 1rem;
+    }
+    .star {
+      margin-top: 10px;
+      i {
+        color: goldenrod;
+      }
+    }
+  }
+}
+
+.main-review-wrapper .card:hover {
+  transform: scale(1.01);
+  background-color: #f0f6e7;
+}
+/* ========= Review Section End Here ========= */
+
+/* ========== Footer Section Start Here ========= */
+.main-footer-wrapper .my-footer-card {
+  h4 {
+    font-family: var(--popFont);
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    i {
+      margin-right: 10px;
+      color: var(--goldColor);
+    }
+  }
+  .para {
+    font-family: sans-serif;
+    color: grey;
+    font-size: 15px;
+  }
+  .social {
+    display: flex;
+    gap: 10px;
+    span {
+      display: inline-block;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      width: 50px;
+      height: 50px;
+      border-radius: 4px;
+      background-color: #ddd;
+      font-size: 1.3rem;
+      a {
+        color: blueviolet;
+      }
+    }
+  }
+}
+
+.main-footer-wrapper .my-footer-card {
+  div {
+    font-family: var(--popFont);
+    line-height: 30px;
+    a {
+      color: var(--hTextColor);
+      text-decoration: none;
+      transition: all 0.6s;
+    }
+  }
+}
+.main-footer-wrapper .my-footer-card a:hover {
+  color: blueviolet;
+}
+/* ========== Footer Section End Here ========= */

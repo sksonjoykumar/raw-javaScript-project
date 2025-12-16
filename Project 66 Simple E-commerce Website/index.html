@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Shop</title>
+
+    <!-- ========= CSS Link ======== -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <!-- ========== Bootstrap 5 Link ========= -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+      defer
+    ></script>
+
+    <!-- Swiper JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
+      defer
+    ></script>
+
+    <!-- ======== FontAwesome Link ========= -->
+    <script
+      src="https://kit.fontawesome.com/8d424f8808.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+
+    <!-- ========= JS File Link ========= -->
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <!-- =======Navbar Section Start Here ========== -->
+    <nav class="navbar navbar-expand-md main-navbar-container top-0 fixed-top">
+      <div class="container">
+        <h4 class="">
+          <a href="./index.html" class="navbar-brand">TheShop</a>
+        </h4>
+        <div class="collapse navbar-collapse navbar-warper">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="#" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="#product-wrapper" class="nav-link">Products</a>
+            </li>
+            <li class="nav-item">
+              <a href="#new-arrival" class="nav-link">New Arrivals</a>
+            </li>
+            <li class="nav-item">
+              <a href="#review" class="nav-link">Reviews</a>
+            </li>
+            <li class="nav-item">
+              <a href="#newsletters" class="nav-link">Newsletters</a>
+            </li>
+          </ul>
+          <div class="close-icons">
+            <i class="fa-solid fa-xmark" id="close-icon"></i>
+          </div>
+        </div>
+        <div class="icon-wrapper d-flex justify-content-end">
+          <a href="#" class="nav-link"
+            ><i class="fa-solid fa-magnifying-glass" id="search-btn"></i>
+            <i class="fa-solid fa-xmark" id="close"></i>
+            <div class="search-box">
+              <input
+                type="search"
+                name="search"
+                id=""
+                class="input-box"
+                placeholder="Search here"
+              />
+            </div>
+          </a>
+          <a href="#" class="nav-link"
+            ><i class="fa-solid fa-cart-shopping"></i
+          ></a>
+          <a href="#" class="nav-link"
+            ><i class="fa-regular fa-user" id="user"></i>
+
+            <div class="form-wrapper">
+              <form action="#">
+                <label for="email" class="form-label">Login Now</label><br />
+                <input
+                  type="email"
+                  name="email"
+                  id=""
+                  class="form-control"
+                  placeholder="Enter Email"
+                />
+                <button type="button">LOGIN</button>
+                <p>Forget Password <a href="#" class="link">Reset Now</a></p>
+                <p>Don't have account<a href="#" class="link">Create One</a></p>
+              </form>
+            </div>
+          </a>
+        </div>
+        <div class="bar-btn">
+          <i class="fa-solid fa-bars-staggered fs-3" id="bar-icon"></i>
+        </div>
+      </div>
+    </nav>
+    <!-- =======Navbar Section End Here ========== -->
+
+    <!-- ========= Heading Slider Start Here ====== -->
+
+    <section class="container slider-main-container">
+      <div class="slider-wrapper">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="slider">
+                <img src="./images/img-2/h1.jpg" alt="" />
+                <div class="slider-text">
+                  <p>Shop Now</p>
+                  <h3>New Arrival of Fresh Products</h3>
+                  <button type="button">Shop Now</button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="slider">
+                <img src="./images/img-2/h3.jpg" alt="" />
+                <div class="slider-text">
+                  <p>Shop Now</p>
+                  <h3>New Arrival of Fresh Products</h3>
+                  <button type="button">Shop Now</button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="slider">
+                <img src="./images/img-2/h4.jpg" alt="" />
+                <div class="slider-text">
+                  <p>Shop Now</p>
+                  <h3>New Arrival of Fresh Products</h3>
+                  <button type="button">Shop Now</button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="slider">
+                <img
+                  src="./images/img-2/young-beautiful-blonde-womh2.jpg"
+                  alt=""
+                />
+                <div class="slider-text">
+                  <p>Shop Now</p>
+                  <h3>New Arrival of Fresh Products</h3>
+                  <button type="button">Shop Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========= Heading Slider End Here ====== -->
+
+    <!-- ========= New Arrival Section Start Here ======== -->
+
+    <section class="container new-arrival-wrapper" id="new-arrival">
+      <div class="new-arrival">
+        <div class="heading">
+          <h4>New Arrival</h4>
+        </div>
+        <div class="row">
+          <div class="col-md-3 mb-3">
+            <div class="mycard">
+              <img src="./images/img-1/f1.jpg" alt="" />
+              <div class="badge">
+                <span>-20%</span>
+              </div>
+              <div class="overly">
+                <div class="text">
+                  <button type="button">BUY NOW</button>
+                  <h5></h5>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard">
+              <img src="./images/img-1/f2.jpg" alt="" />
+              <div class="badge">
+                <span>-20%</span>
+              </div>
+              <div class="overly">
+                <div class="text">
+                  <button type="button">BUY NOW</button>
+                  <h5></h5>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard">
+              <img src="./images/img-1/f3.jpg" alt="" />
+              <div class="badge">
+                <span>-20%</span>
+              </div>
+              <div class="overly">
+                <div class="text">
+                  <button type="button">BUY NOW</button>
+                  <h5></h5>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard">
+              <img src="./images/img-1/f4.jpg" alt="" />
+              <div class="badge">
+                <span>-20%</span>
+              </div>
+              <div class="overly">
+                <div class="text">
+                  <button type="button">BUY NOW</button>
+                  <h5></h5>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========= New Arrival Section End Here ======== -->
+    <!-- ========= Our Product Section Start Here ======== -->
+    <section class="container our-products-wrapper" id="product-wrapper">
+      <div class="our-product">
+        <div class="heading">
+          <h4>Our Product</h4>
+        </div>
+        <div class="row">
+          <div class="col-md-3 mb-3">
+            <a href="./product-page.html" class="text-decoration-none">
+              <div class="mycard-2">
+                <img src="./images/img-1/f5.jpg" alt="" />
+                <div class="text-wrapper">
+                  <div class="text-data">
+                    <h5>Casual T-Shirt</h5>
+                    <div class="reating">
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                    </div>
+                    <p>$45.95</p>
+                  </div>
+                </div>
+                <div class="card-icon">
+                  <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+                <div class="badge-2">
+                  <span>-30%</span>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard-2">
+              <img src="./images/img-1/f6.jpg" alt="" />
+              <div class="text-wrapper">
+                <div class="text-data">
+                  <h5>Casual T-Shirt</h5>
+                  <div class="reating">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>$45.95</p>
+                </div>
+              </div>
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="badge-2">
+                <span>-30%</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard-2">
+              <img src="./images/img-1/f1.jpg" alt="" />
+              <div class="text-wrapper">
+                <div class="text-data">
+                  <h5>Casual T-Shirt</h5>
+                  <div class="reating">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>$45.95</p>
+                </div>
+              </div>
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="badge-2">
+                <span>-30%</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard-2">
+              <img src="./images/img-1/f3.jpg" alt="" />
+              <div class="text-wrapper">
+                <div class="text-data">
+                  <h5>Casual T-Shirt</h5>
+                  <div class="reating">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>$45.95</p>
+                </div>
+              </div>
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="badge-2">
+                <span>-30%</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard-2">
+              <img
+                src="./images/img-2/cheerful-passionate-attractive-lady-elegant-dress.jpg"
+                alt=""
+              />
+              <div class="text-wrapper">
+                <div class="text-data">
+                  <h5>Casual T-Shirt</h5>
+                  <div class="reating">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>$45.95</p>
+                </div>
+              </div>
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="badge-2">
+                <span>-30%</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard-2">
+              <img
+                src="./images/img-2/beautiful-woman-purple-sweater-skirt.jpg"
+                alt=""
+              />
+              <div class="text-wrapper">
+                <div class="text-data">
+                  <h5>Casual T-Shirt</h5>
+                  <div class="reating">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>$45.95</p>
+                </div>
+              </div>
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="badge-2">
+                <span>-30%</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard-2">
+              <img
+                src="./images/img-2/fashion-woman-with-clothes_1203-8302.jpg"
+                alt=""
+              />
+              <div class="text-wrapper">
+                <div class="text-data">
+                  <h5>Casual T-Shirt</h5>
+                  <div class="reating">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>$45.95</p>
+                </div>
+              </div>
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="badge-2">
+                <span>-30%</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard-2">
+              <img src="./images/img-2/girl-watering-flowers.jpg" alt="" />
+              <div class="text-wrapper">
+                <div class="text-data">
+                  <h5>Casual T-Shirt</h5>
+                  <div class="reating">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>$45.95</p>
+                </div>
+              </div>
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="badge-2">
+                <span>-30%</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard-2">
+              <img
+                src="./images/img-2/young-woman-beautiful-red-dress (1).jpg"
+                alt=""
+              />
+              <div class="text-wrapper">
+                <div class="text-data">
+                  <h5>Casual T-Shirt</h5>
+                  <div class="reating">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>$45.95</p>
+                </div>
+              </div>
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="badge-2">
+                <span>-30%</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard-2">
+              <img
+                src="./images/img-2/woman-green-dress-hat-yellow-background.jpg"
+                alt=""
+              />
+              <div class="text-wrapper">
+                <div class="text-data">
+                  <h5>Casual T-Shirt</h5>
+                  <div class="reating">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>$45.95</p>
+                </div>
+              </div>
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="badge-2">
+                <span>-30%</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard-2">
+              <img
+                src="./images/img-2/young-woman-beautiful-red-dress.jpg"
+                alt=""
+              />
+              <div class="text-wrapper">
+                <div class="text-data">
+                  <h5>Casual T-Shirt</h5>
+                  <div class="reating">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>$45.95</p>
+                </div>
+              </div>
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="badge-2">
+                <span>-30%</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="mycard-2">
+              <img
+                src="./images/img-2/fashion-woman-with-clothes_1203-8302.jpg"
+                alt=""
+              />
+              <div class="text-wrapper">
+                <div class="text-data">
+                  <h5>Casual T-Shirt</h5>
+                  <div class="reating">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>$45.95</p>
+                </div>
+              </div>
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="badge-2">
+                <span>-30%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= Our Product Section End Here ======== -->
+
+    <!-- ========= Our Customer Section Start Here ======== -->
+
+    <section class="container our-customer-wrapper" id="review">
+      <div class="customer">
+        <div class="heading">
+          <h4>Our Customer's</h4>
+        </div>
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <div class="customer-card">
+              <div class="d-flex justify-content-center">
+                <img src="./images/img-2/review-1 (2).jpg" alt="" />
+              </div>
+              <div class="text-data">
+                <div class="reating">
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                </div>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Magnam voluptates iusto laborum beatae.
+                </p>
+                <h3>John Doe</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-3">
+            <div class="customer-card">
+              <div class="d-flex justify-content-center">
+                <img src="./images/img-2/review-1 (1).jpg" alt="" />
+              </div>
+              <div class="text-data">
+                <div class="reating">
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                </div>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Magnam voluptates iusto laborum beatae.
+                </p>
+                <h3>John Doe</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-3">
+            <div class="customer-card">
+              <div class="d-flex justify-content-center">
+                <img src="./images/img-2/review-1 (3).jpg" alt="" />
+              </div>
+              <div class="text-data">
+                <div class="reating">
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                </div>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Magnam voluptates iusto laborum beatae.
+                </p>
+                <h3>John Doe</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========= Our Customer Section End Here ======== -->
+
+    <!-- ========= Newsletter Section Start Here ======== -->
+    <section class="newsletter-wrapper" id="newsletters">
+      <div class="container">
+        <div class="newsletter-content">
+          <div class="left-wrapper">
+            <h4>Join Our Newsletter</h4>
+            <p>
+              Get E-mail updates about our latest shop and
+              <a href="#" class="">special offers</a>
+            </p>
+          </div>
+          <div class="right-wrapper">
+            <div class="input-box">
+              <i class="fa-regular fa-envelope"></i>
+              <input
+                type="email"
+                name="email"
+                id=""
+                placeholder="Enter email"
+              />
+
+              <button type="button">Sign Up</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========= Newsletter Section End Here ======== -->
+
+    <!-- =========== Footer Section Start Here =========== -->
+    <footer class="container main-footer-wrapper" id="footer">
+      <div class="footer-wrapper">
+        <div class="row">
+          <div class="col-md-3 mb-3">
+            <div class="footer-text">
+              <h4>TheShop</h4>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Repellendus quam adipisci alias minus molestias atque
+                voluptatum.
+              </p>
+              <div class="social">
+                <span
+                  ><a href="#"><i class="fa-brands fa-facebook"></i></a
+                ></span>
+                <span
+                  ><a href="#"><i class="fa-brands fa-twitter"></i></a
+                ></span>
+                <span
+                  ><a href="#"><i class="fa-brands fa-instagram"></i></a
+                ></span>
+                <span
+                  ><a href="#"><i class="fa-brands fa-youtube"></i></a
+                ></span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="footer-text">
+              <h4>Support</h4>
+              <div class="text">
+                <p><a href="#">Product</a></p>
+                <p><a href="#">Help & Support</a></p>
+                <p><a href="#">Return Policy</a></p>
+                <p><a href="#">Terms Of Use</a></p>
+                <p><a href="#">FAQ</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="footer-text">
+              <h4>Our Branches</h4>
+              <div class="text">
+                <p><a href="#">India</a></p>
+                <p><a href="#">Bangladesh</a></p>
+                <p><a href="#">United State</a></p>
+                <p><a href="#">Canada</a></p>
+                <p><a href="#">Germany</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="footer-text">
+              <h4>Payment Method</h4>
+              <div class="payment-img">
+                <a href="#">
+                  <img src="./images/img-2/payment.jpg" alt="" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center">
+          <p>© All reserved theshop.com</p>
+        </div>
+      </div>
+    </footer>
+    <!-- =========== Footer Section End Here =========== -->
+  </body>
+</html>

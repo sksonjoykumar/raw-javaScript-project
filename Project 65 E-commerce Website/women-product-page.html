@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Store</title>
+  <!-- Favicon  -->
+    <link
+      rel="shortcut icon"
+      href="./images/favicon/Screensho 171207.png"
+      type="image/x-icon"
+    />
+    <!-- CSS Link  -->
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./product-page.css" />
+    <link rel="stylesheet" href="./women-product-page.css" />
+
+    <!-- Bootstrap CDN  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <!-- Swiper JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
+      defer
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+      defer
+    ></script>
+
+    <!-- fontAwesome CDN -->
+    <script
+      src="https://kit.fontawesome.com/8d424f8808.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+
+    <!-- JS link  -->
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <!-- responsive top navbar  -->
+    <nav
+      class="navbar second-navbar-container navbar-expand-md top-navbar-display responsive-to-navbar"
+    >
+      <div class="container">
+        <div class="navbar-warper d-flex gap-4">
+          <div class="logo-warper">
+            <h3 class="logo">
+              <a href="./index.html" class="nav-link">.Store</a>
+            </h3>
+            <span class="logo-bads"></span>
+          </div>
+        </div>
+        <div class="navbar-warper d-flex gap-4 right-warper">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="#" class="nav-link"
+                ><i class="fa-regular fa-heart"></i
+              ></a>
+            </li>
+            <span class="badgs">0</span>
+          </ul>
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="./cart.html" class="nav-link"
+                ><i class="fa-solid fa-cart-shopping"></i
+              ></a>
+            </li>
+            <span class="badgs">0</span>
+          </ul>
+
+          <ul class="navbar-nav total">
+            <li class="nav-item">
+              <a href="#" class="nav-link">$0.00</a>
+            </li>
+            <span class="price-badgs">Total</span>
+          </ul>
+          <ul class="navbar-nav total">
+            <li class="nav-item">
+              <a href="#" class="nav-link bar-btn"
+                ><i class="fa-solid fa-bars-staggered fs-3"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="my-main-wrapper">
+      <!-- =========== Top Navbar start Here ========= -->
+
+      <nav
+        class="container top-navbar-warper d-flex justify-content-between top-main-navbar"
+      >
+        <div class="nav-warper d-flex gap-4">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="#" class="nav-link">Blog</a>
+            </li>
+          </ul>
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="#" class="nav-link">Featured</a>
+            </li>
+          </ul>
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="./product-page-2.html" class="nav-link">Products</a>
+            </li>
+          </ul>
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="#" class="nav-link">Wishlist</a>
+            </li>
+          </ul>
+        </div>
+        <div class="nav-warper d-flex gap-4">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="#" class="nav-link">Sign Up</a>
+            </li>
+          </ul>
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="#" class="nav-link">My Account</a>
+            </li>
+          </ul>
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="#" class="nav-link">Order Tracking</a>
+            </li>
+          </ul>
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="#" class="nav-link usd">
+                USD <i class="fa-solid fa-chevron-down"></i
+              ></a>
+              <ul class="navbar-nav child-nav">
+                <li class="nav-item">
+                  <a href="#" class="nav-link link">EU</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link link">EURO</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link link">GEU</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link link">TK</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="#" class="nav-link"
+                >English <i class="fa-solid fa-chevron-down"></i
+              ></a>
+              <ul class="navbar-nav child-nav">
+                <li class="nav-item">
+                  <a href="#" class="nav-link link">Bengali</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link link">Hindi</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link link">German</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link link">Spanish</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <div class="closebtn">
+          <a href="#" class="nav-link closeBtn"
+            ><i class="fa-solid fa-xmark"></i
+          ></a>
+        </div>
+      </nav>
+
+      <!-- =========== Top Navbar End Here ========= -->
+      <!-- =========== Second Navbar Start Here ========= -->
+      <nav class="navbar second-navbar-container navbar-expand-md">
+        <div class="container">
+          <div class="navbar-warper left-warpper d-flex gap-4">
+            <div class="logo-warper logo-warper-2">
+              <h3 class="logo">
+                <a href="./index.html" class="nav-link">.Store</a>
+              </h3>
+              <span class="logo-bads"></span>
+            </div>
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a href="./index.html" class="nav-link">Home</a>
+              </li>
+            </ul>
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a href="#" class="nav-link">Shop</a>
+              </li>
+            </ul>
+            <ul class="navbar-nav">
+              <li class="nav-item women-item">
+                <a href="#" class="nav-link"
+                  >Women <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <div class="mega">
+                  <div class="my-container container">
+                    <div class="wrapper">
+                      <div class="flex-col">
+                        <div class="my-row">
+                          <h4>WOMEN'S CLOTHING</h4>
+                          <ul>
+                            <li><a href="#">Dress</a></li>
+                            <li><a href="#">Tops & Tees</a></li>
+                            <li><a href="#">Jacket's Coats</a></li>
+                            <li><a href="#">Pants & Capris</a></li>
+                            <li><a href="#">Sweater</a></li>
+                            <li><a href="#">Costumes</a></li>
+                            <li><a href="#">Hoodies & Sweatshirts</a></li>
+                            <li><a href="#">Pajamas & Robes</a></li>
+                            <li><a href="#">Shorts</a></li>
+                            <li><a href="#">Swimwear</a></li>
+                          </ul>
+                        </div>
+                      </div>
+                      <div class="flex-col">
+                        <div class="my-row">
+                          <h4>JEWELRY</h4>
+                          <ul class="">
+                            <li><a href="#">Dress</a></li>
+                            <li><a href="#">Tops & Tees</a></li>
+                            <li><a href="#">Jacket's Coats</a></li>
+                            <li><a href="#">Pants & Capris</a></li>
+                            <li><a href="#">Sweater</a></li>
+                            <li><a href="#">Costumes</a></li>
+                            <li><a href="#">Hoodies & Sweatshirts</a></li>
+                          </ul>
+                        </div>
+                      </div>
+                      <div class="flex-col">
+                        <div class="my-row">
+                          <h4>BEAUTY</h4>
+                          <ul class="">
+                            <li><a href="#">Dress</a></li>
+                            <li><a href="#">Tops & Tees</a></li>
+                            <li><a href="#">Jacket's Coats</a></li>
+                            <li><a href="#">Pants & Capris</a></li>
+                            <li><a href="#">Sweater</a></li>
+                            <li><a href="#">Costumes</a></li>
+                            <li><a href="#">Hoodies & Sweatshirts</a></li>
+                            <li><a href="#">Pajamas & Robes</a></li>
+                            <li><a href="#">Shorts</a></li>
+                            <li><a href="#">Swimwear</a></li>
+                          </ul>
+                        </div>
+                      </div>
+
+                      <div class="flex-col">
+                        <div class="my-row">
+                          <h4>TOP BRANDS</h4>
+                          <ul class="">
+                            <ul>
+                              <li><a href="#">Nike</a></li>
+                              <li><a href="#">Louis Vuitton</a></li>
+                              <li><a href="#">Hermes</a></li>
+                              <li><a href="#">Gucci</a></li>
+                              <li><a href="#">Zalando</a></li>
+                            </ul>
+                            <ul class="">
+                              <li><a href="#">Nike</a></li>
+                              <li><a href="#">Louis Vuitton</a></li>
+                              <li><a href="#">Hermes</a></li>
+                              <li><a href="#">Gucci</a></li>
+                              <li><a href="#">Zalando</a></li>
+                            </ul>
+                          </ul>
+                        </div>
+                      </div>
+                      <div class="flex-col">
+                        <div class="my-row">
+                          <div class="banner">
+                            <img
+                              src="././images/products/apparel4.jpg"
+                              class=""
+                              alt="img"
+                            />
+                            <div class="text-data">
+                              <h3>MOST WANTED!</h3>
+                              <button type="button">Order Now</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a href="#" class="nav-link">Men</a>
+              </li>
+            </ul>
+            <div class="spots-warper">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a href="#" class="nav-link">Spots</a>
+                </li>
+              </ul>
+              <span class="newbadgs">New!</span>
+            </div>
+          </div>
+          <div class="navbar-warper d-flex gap-4 right-warper right-warper-2">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="fa-regular fa-heart"></i
+                ></a>
+              </li>
+              <span class="badgs">0</span>
+            </ul>
+            <ul class="navbar-nav nav-cart-wrapper">
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="fa-solid fa-cart-shopping" id="my-id-btn"></i
+                ></a>
+              </li>
+              <span class="badgs">5</span>
+            </ul>
+            <ul class="navbar-nav total">
+              <li class="nav-item">
+                <a href="#" class="nav-link">$1403.00</a>
+              </li>
+              <span class="price-badgs">Total</span>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- ======= Cart Design Start Here ======== -->
+      <div class="cart-wrapper container">
+        <div class="main-cart">
+          <h4>5 items in cart</h4>
+          <div class="cart-item">
+            <div class="img">
+              <img src="./images/products/home1.jpg" alt="" />
+            </div>
+            <div class="text">
+              <div class="d-flex">
+                <h3>Lorem ipsum dolor sit amet</h3>
+                <span><i class="fa-solid fa-xmark"></i></span>
+              </div>
+              <p>$340.00</p>
+            </div>
+          </div>
+          <div class="cart-item">
+            <div class="img">
+              <img src="./images/products/home1.jpg" alt="" />
+            </div>
+            <div class="text">
+              <div class="d-flex">
+                <h3>Lorem ipsum dolor sit amet</h3>
+                <span><i class="fa-solid fa-xmark"></i></span>
+              </div>
+              <p>$340.00</p>
+            </div>
+          </div>
+          <div class="cart-item">
+            <div class="img">
+              <img src="./images/products/home1.jpg" alt="" />
+            </div>
+            <div class="text">
+              <div class="d-flex">
+                <h3>Lorem ipsum dolor sit amet</h3>
+                <span><i class="fa-solid fa-xmark"></i></span>
+              </div>
+              <p>$340.00</p>
+            </div>
+          </div>
+          <div class="cart-item">
+            <div class="img">
+              <img src="./images/products/home1.jpg" alt="" />
+            </div>
+            <div class="text">
+              <div class="d-flex">
+                <h3>Lorem ipsum dolor sit amet</h3>
+                <span><i class="fa-solid fa-xmark"></i></span>
+              </div>
+              <p>$340.00</p>
+            </div>
+          </div>
+          <div class="cart-item">
+            <div class="img">
+              <img src="./images/products/home1.jpg" alt="" />
+            </div>
+            <div class="text">
+              <div class="d-flex">
+                <h3>Lorem ipsum dolor sit amet</h3>
+                <span><i class="fa-solid fa-xmark"></i></span>
+              </div>
+              <p>$340.00</p>
+            </div>
+          </div>
+          <div class="text-data">
+            <h5>Subtotal</h5>
+            <h4>$1533.88</h4>
+            <div class="mybtn">
+              <button type="button">Checkout</button>
+            <button type="button">View Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- ======= Cart Design End Here ======== -->
+      <!-- =========== Second Navbar End Here ========= -->
+      <!-- =========== Search Bar Section Start Here ========= -->
+      <section class="search-bar-container">
+        <div class="container">
+          <div class="search-wrapper">
+            <div class="myheading">
+              <div class="text-data">
+                <h4 class="d-flex justify-content-between">
+                  All Departments
+                  <a href="#" class="text-decoration-none">
+                    <i
+                      class="fa-solid fa-bars-staggered fs-4"
+                      id="bar-btn-2"
+                    ></i>
+                    <i class="fa-solid fa-xmark fs-4" id="closeBtn-2"></i>
+                  </a>
+                </h4>
+                <p>Total 1509 Products</p>
+              </div>
+            </div>
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input
+                type="search"
+                name="search"
+                id=""
+                placeholder="Search for Products"
+              />
+              <button type="button">Search</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- =========== Search Bar Section End Here ========= -->
+
+      <!-- ========= ALL Departments Section Start Here ========= -->
+      <section class="container all-departments-container">
+        <div class="wrapper">
+          <div class="left-warpper left-warpper2" id="left-warpper">
+            <div class="item-warpper">
+              <ul class="navbar-nav">
+                <li class="nav-item beauty">
+                  <a
+                    href="#"
+                    id=""
+                    class="nav-link d-flex justify-content-between"
+                  >
+                    Beauty <i class="fa-solid fa-chevron-right mx-3"></i
+                  ></a>
+                  <div class="subnavbar">
+                    <ul class="navbar-nav">
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">makeup</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">Hair</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">Lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">makeup</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">makeup</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">makeup</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">makeup</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="nav-item electronic">
+                  <a
+                    href="#"
+                    id=""
+                    class="nav-link d-flex justify-content-between"
+                    >Electronic <i class="fa-solid fa-chevron-right mx-3"></i
+                  ></a>
+                  <div class="subnavbar subnavbar-2">
+                    <ul class="navbar-nav">
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">Mobile</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">Laptop</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">Lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">Bulb</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">Light</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">UPS</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">Computer</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="nav-item women-fashion">
+                  <a
+                    href="#"
+                    id=""
+                    class="nav-link d-flex justify-content-between"
+                    >Women's Fashion
+                    <i class="fa-solid fa-chevron-right mx-3"></i
+                  ></a>
+                  <div class="subnavbar subnavbar-3">
+                    <ul class="navbar-nav">
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">Lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">lorem</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a href="#" id="" class="nav-link">Men's Fashion</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" id="" class="nav-link">Girl's Fashion</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" id="" class="nav-link">Boy's Fashion </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" id="" class="nav-link">Health & Household</a>
+                </li>
+                <li class="nav-item home">
+                  <a
+                    href="#"
+                    id=""
+                    class="nav-link d-flex justify-content-between"
+                    >Home & Kitchen
+                    <i class="fa-solid fa-chevron-right mx-3"></i
+                  ></a>
+                  <div class="subnavbar subnavbar-4">
+                    <ul class="navbar-nav">
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">Lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">lorem</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">lorem</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a href="#" id="" class="nav-link">Pet Supplies</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" id="" class="nav-link">Sports</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" id="" class="nav-link">Best Seller</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ========= ALL Departments Section End Here ========= -->
+    </div>
+
+    <!-- ========= All Categories Section Start Here ======== -->
+    <div class="container main-categories-section">
+      <div class="main-wrapper">
+        <div class="left-slider-wrapper">
+          <span class="x-mark"
+            ><i class="fa-solid fa-xmark" id="close-menu-btn"></i
+          ></span>
+          <div class="radio-select">
+            <h5>Category</h5>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" /> <span>Bags</span>
+              </label>
+              <span class="my">15</span>
+            </div>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" />
+                <span>Beauty</span></label
+              >
+              <span>30</span>
+            </div>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" />
+                <span>Clothing</span></label
+              >
+              <span>55</span>
+            </div>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" />
+                <span>Jewelry</span></label
+              >
+              <span>80</span>
+            </div>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" />
+                <span>Shoes</span></label
+              >
+              <span>34</span>
+            </div>
+          </div>
+          <div class="radio-select">
+            <h5>Activity</h5>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" />
+                <span>Athletic</span></label
+              >
+              <span>15</span>
+            </div>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" />
+                <span>Lounge</span></label
+              >
+              <span>30</span>
+            </div>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" />
+                <span>Outdoor</span></label
+              >
+              <span>55</span>
+            </div>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" />
+                <span>Travel</span></label
+              >
+              <span>80</span>
+            </div>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" />
+                <span>Urban</span></label
+              >
+              <span>34</span>
+            </div>
+          </div>
+          <div class="radio-select">
+            <h5>Brands</h5>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" /> <span>Nike</span></label
+              >
+              <span>15</span>
+            </div>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" />
+                <span>Louis Vuitton</span></label
+              >
+              <span>30</span>
+            </div>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" />
+                <span>Hermes</span></label
+              >
+              <span>55</span>
+            </div>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" />
+                <span>Gucci</span></label
+              >
+              <span>80</span>
+            </div>
+            <div class="radio-type">
+              <label for="radio"
+                ><input type="checkbox" name="radio" /> <span>Zara</span></label
+              >
+              <span>34</span>
+            </div>
+          </div>
+          <div class="color">
+            <h5>Color</h5>
+            <label>
+              <input type="radio" name="color" id="" />
+              <span class="swatch" style="background-color: red"></span>
+            </label>
+            <label>
+              <input type="radio" name="color" id="" />
+              <span class="swatch" style="background-color: #697782"></span>
+            </label>
+            <label>
+              <input type="radio" name="color" id="" />
+              <span class="swatch" style="background-color: #3476bc"></span>
+            </label>
+            <label>
+              <input type="radio" name="color" id="" />
+              <span class="swatch" style="background-color: #169b77"></span>
+            </label>
+            <label>
+              <input type="radio" name="color" id="" />
+              <span class="swatch" style="background-color: #babad2"></span>
+            </label>
+          </div>
+          <div class="price-range">
+            <h5>Price</h5>
+            <input type="range" name="range" id="" />
+            <div class="text">
+              <span>$10</span>
+              <span>$1000</span>
+            </div>
+          </div>
+        </div>
+        <div class="right-slider-wrapper">
+          <div class="main-text-data-wrapper">
+            <div class="heading d-flex align-items-center gap-3">
+              <span class="menu-btn"
+                ><i class="fa-solid fa-bars fs-2" id="menu-btn"></i
+              ></span>
+              <a href="./index.html">Home / </a>
+              <a href="./index.html" class="women">Women</a>
+            </div>
+            <div class="women-text">
+              <h4>Women</h4>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto
+                perferendis libero delectus quo. Sit, accusamus? Delectus
+                voluptatum suscipit alias sequi id assumenda nam molestias
+                consequuntur officiis optio incidunt quam fugiat quisquam, quis
+                dolorem in, perferendis qui? Molestias cumque similique dicta
+                cupiditate accusantium reiciendis illo! Repudiandae corrupti
+                laudantium sapiente eum ratione. Lorem ipsum dolor sit amet,
+                consectetur adipisicing elit. Iusto perferendis libero delectus
+                quo. Sit, accusamus? Delectus voluptatum suscipit alias sequi id
+                assumenda nam molestias consequuntur officiis optio incidunt
+                quam fugiat quisquam, quis dolorem in, perferendis qui?
+                Molestias cumque similique dicta cupiditate accusantium
+                reiciendis illo! Repudiandae corrupti laudantium sapiente eum
+                ratione.
+              </p>
+            </div>
+          </div>
+          <div class="select-wrapper d-flex justify-content-between">
+            <div class="select-item d-flex justify-content-start">
+              <select name="select" id="">
+                <option value="Sort by default">Default</option>
+                <option value="Sort by brand">Sort by brand</option>
+                <option value="Sort by product">Sort by product</option>
+                <option value="Sort by price">Price low to high</option>
+                <option value="Sort by price">Price high to low</option>
+              </select>
+            </div>
+            <div class="select-item">
+              <select name="select" id="">
+                <option value="">6 item</option>
+                <option value="">8 item</option>
+                <option value="">10 item</option>
+                <option value="">12 item</option>
+                <option value="">14 item</option>
+              </select>
+            </div>
+          </div>
+
+          <section class="container main-features-wrapper">
+            <div class="row">
+              <div class="col-md-4 mb-3">
+                <div class="card-wrapper card">
+                  <img src="./images/products/apparel3.jpg" alt="" />
+                  <div class="card-text">
+                    <div class="star">
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <span>(1503)</span>
+                    </div>
+                    <h4>Men Slip Shoes Casual With</h4>
+                    <p>$56.66 <del>$61.00</del></p>
+                  </div>
+
+                  <p class="bagds-1 bagds">
+                    <i class="fa-regular fa-heart"></i>
+                  </p>
+                  <p class="bagds-2 bagds">25%</p>
+
+                  <div class="badgs-wrapper">
+                    <p class="bagds-3 bagds">
+                      <i class="fa-brands fa-squarespace"></i>
+                    </p>
+                    <p class="bagds-4 bagds">
+                      <i class="fa-solid fa-arrows-rotate"></i>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-3">
+                <div class="card-wrapper card">
+                  <img src="./images/products/apparel2.jpg" alt="" />
+                  <div class="card-text">
+                    <div class="star">
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <span>(1503)</span>
+                    </div>
+                    <h4>Men Slip Shoes Casual With</h4>
+                    <p>$56.66 <del>$61.00</del></p>
+                  </div>
+
+                  <p class="bagds-1 bagds">
+                    <i class="fa-regular fa-heart"></i>
+                  </p>
+                  <p class="bagds-2 bagds">25%</p>
+
+                  <div class="badgs-wrapper">
+                    <p class="bagds-3 bagds">
+                      <i class="fa-brands fa-squarespace"></i>
+                    </p>
+                    <p class="bagds-4 bagds">
+                      <i class="fa-solid fa-arrows-rotate"></i>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-3">
+                <div class="card-wrapper card">
+                  <img src="./images/products/apparel3.jpg" alt="" />
+                  <div class="card-text">
+                    <div class="star">
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <span>(1503)</span>
+                    </div>
+                    <h4>Men Slip Shoes Casual With</h4>
+                    <p>$56.66 <del>$61.00</del></p>
+                  </div>
+
+                  <p class="bagds-1 bagds">
+                    <i class="fa-regular fa-heart"></i>
+                  </p>
+                  <p class="bagds-2 bagds">25%</p>
+
+                  <div class="badgs-wrapper">
+                    <p class="bagds-3 bagds">
+                      <i class="fa-brands fa-squarespace"></i>
+                    </p>
+                    <p class="bagds-4 bagds">
+                      <i class="fa-solid fa-arrows-rotate"></i>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-3">
+                <div class="card-wrapper card">
+                  <img src="./images/products/apparel4.jpg" alt="" />
+                  <div class="card-text">
+                    <div class="star">
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <span>(1503)</span>
+                    </div>
+                    <h4>Men Slip Shoes Casual With</h4>
+                    <p>$56.66 <del>$61.00</del></p>
+                  </div>
+
+                  <p class="bagds-1 bagds">
+                    <i class="fa-regular fa-heart"></i>
+                  </p>
+                  <p class="bagds-2 bagds">25%</p>
+
+                  <div class="badgs-wrapper">
+                    <p class="bagds-3 bagds">
+                      <i class="fa-brands fa-squarespace"></i>
+                    </p>
+                    <p class="bagds-4 bagds">
+                      <i class="fa-solid fa-arrows-rotate"></i>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-3">
+                <div class="card-wrapper card">
+                  <img src="./images/products/apparel5.jpg" alt="" />
+                  <div class="card-text">
+                    <div class="star">
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <span>(1503)</span>
+                    </div>
+                    <h4>Men Slip Shoes Casual With</h4>
+                    <p>$56.66 <del>$61.00</del></p>
+                  </div>
+
+                  <p class="bagds-1 bagds">
+                    <i class="fa-regular fa-heart"></i>
+                  </p>
+                  <p class="bagds-2 bagds">25%</p>
+
+                  <div class="badgs-wrapper">
+                    <p class="bagds-3 bagds">
+                      <i class="fa-brands fa-squarespace"></i>
+                    </p>
+                    <p class="bagds-4 bagds">
+                      <i class="fa-solid fa-arrows-rotate"></i>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-3">
+                <div class="card-wrapper card">
+                  <img src="./images/products/apparel6.jpg" alt="" />
+                  <div class="card-text">
+                    <div class="star">
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <i class="fa-regular fa-star"></i>
+                      <span>(1503)</span>
+                    </div>
+                    <h4>Men Slip Shoes Casual With</h4>
+                    <p>$56.66 <del>$61.00</del></p>
+                  </div>
+
+                  <p class="bagds-1 bagds">
+                    <i class="fa-regular fa-heart"></i>
+                  </p>
+                  <p class="bagds-2 bagds">25%</p>
+
+                  <div class="badgs-wrapper">
+                    <p class="bagds-3 bagds">
+                      <i class="fa-brands fa-squarespace"></i>
+                    </p>
+                    <p class="bagds-4 bagds">
+                      <i class="fa-solid fa-arrows-rotate"></i>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+    <!-- ========= All Categories Section End Here ======== -->
+
+    <!-- ======= 2 Banner Section Start Here ======== -->
+
+    <section class="container banner-2-wrapper">
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <div class="banner-wrapper">
+            <div class="text-wrapper">
+              <h5>Brutal Sale!</h5>
+              <h4>Get the deal in here</h4>
+              <h3>Living Room Chair</h3>
+              <a href="#">
+                <button type="button">Shop Now</button>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 mb-3">
+          <div class="banner-wrapper banner-wrapper-2">
+            <div class="text-wrapper">
+              <h5>Brutal Sale!</h5>
+              <h4>Discount everyday</h4>
+              <h3>Office Outfit</h3>
+              <a href="#">
+                <button type="button">Shop Now</button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= 2 Banner Section End Here ======== -->
+
+    <!-- ======= 3 Banner Section Start Here ======== -->
+    <section class="container banner-3-wrapper">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="banner-3-card">
+            <img src="./images/banner/procat1.jpg" alt="" />
+            <div class="banner-text">
+              <h5>Beauty</h5>
+              <p><a href="#">Makeup</a></p>
+              <p><a href="#"> Skin Care </a></p>
+              <p><a href="#">Hair Care</a></p>
+              <p><a href="#">Fragrance</a></p>
+              <p><a href="#">Foot & Head Care</a></p>
+              <a href="#"> View all <i class="fa-solid fa-arrow-right"></i> </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="banner-3-card">
+            <img src="./images/banner/procat2.jpg" alt="" />
+            <div class="banner-text">
+              <h5>Gadgets</h5>
+              <p><a href="#">Camera</a></p>
+              <p><a href="#">Mobile Phone</a></p>
+              <p><a href="#">Computers</a></p>
+              <p><a href="#">IPS & UPS</a></p>
+              <p><a href="#">Headphones</a></p>
+              <a href="#"> View all <i class="fa-solid fa-arrow-right"></i> </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="banner-3-card">
+            <img src="./images/banner/procat3.jpg" alt="" />
+            <div class="banner-text">
+              <h5>Home Decor</h5>
+              <p><a href="#">Kitchen</a></p>
+              <p><a href="#">Dining Room</a></p>
+              <p><a href="#">Pantry</a></p>
+              <p><a href="#">Great Room</a></p>
+              <p><a href="#">Breakfast Nook</a></p>
+              <a href="#"> View all <i class="fa-solid fa-arrow-right"></i> </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======= 3 Banner Section End Here ======== -->
+
+    <!-- ========== Newsletters Section Start Here =======-->
+    <section class="newsletter-wrapper">
+      <div class="container">
+        <div class="news-wrapper">
+          <div class="text-data">
+            <h4>Join Our Newsletter</h4>
+            <p>
+              Get E-mail updates about our latest shop and
+              <span>special offers</span>
+            </p>
+          </div>
+          <div class="input-data">
+            <div class="input-box">
+              <i class="fa-regular fa-envelope"></i>
+              <input
+                type="email"
+                name="email"
+                id=""
+                placeholder="Enter your email"
+              />
+              <button type="button">Sign Up</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========== Newsletters Section Start Here =======-->
+
+    <!-- ========== Footer Section Start Here ======= -->
+    <footer class="bg-body-secondary p-3">
+      <div class="container footer-container">
+        <div class="heading-logo">
+          <h2>.Store</h2>
+          <span class="badgs"></span>
+        </div>
+        <div class="row">
+          <div class="col-md-3">
+            <div class="text-data">
+              <h4>About Us</h4>
+              <p><a href="#">Company info</a></p>
+              <p><a href="#">News</a></p>
+              <p><a href="#">Investor</a></p>
+              <p><a href="#">Careers</a></p>
+              <p><a href="#">Policies</a></p>
+              <p><a href="#">Customers Reviews</a></p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="text-data">
+              <h4>Product Categories</h4>
+              <p><a href="#">Beauty</a></p>
+              <p><a href="#">Electronic</a></p>
+              <p><a href="#">Women's fASHION</a></p>
+              <p><a href="#">Careers</a></p>
+              <p><a href="#">Policies</a></p>
+              <p><a href="#">Customers Reviews</a></p>
+              <p><a href="#">Lorem Lorem</a></p>
+              <p><a href="#">Lorem Lorem</a></p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="text-data">
+              <h4>Payment Info</h4>
+              <p><a href="#">Business Card</a></p>
+              <p><a href="#">Shop With Points</a></p>
+              <p><a href="#">Reload Your Balance</a></p>
+              <p><a href="#">PayPal</a></p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="text-data">
+              <h4>Help & Contact</h4>
+              <p><a href="#">Your Account</a></p>
+              <p><a href="#">Your Order</a></p>
+              <p><a href="#">Shopping Rates</a></p>
+              <p><a href="#">Returns</a></p>
+              <p><a href="#">Assistant</a></p>
+              <p><a href="#">Help</a></p>
+              <p><a href="#">Contact Us</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="social-media">
+          <h4>Social Media</h4>
+          <div class="social social-1">
+            <p>
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            </p>
+            <p>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </p>
+            <p>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </p>
+            <p>
+              <a href="#"><i class="fa-brands fa-telegram"></i></a>
+            </p>
+            <p>
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </p>
+            <p>
+              <a href="#">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+            </p>
+            <p>
+              <a href="#">
+                <i class="fa-brands fa-tiktok"></i>
+              </a>
+            </p>
+            <p>
+              <a href="#">
+                <i class="fa-brands fa-google"></i>
+              </a>
+            </p>
+          </div>
+          <p>© All reserved store.com</p>
+        </div>
+      </div>
+    </footer>
+    <!-- ========== Footer Section End Here ======= -->
+  </body>
+</html>
